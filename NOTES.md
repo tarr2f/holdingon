@@ -1,0 +1,2 @@
+org.vmstudio.visor.api.client.player.pose.PlayerPoseType.java -> get pose pos on tick via: plr.getPoseData(PlayerPoseType.TICK);
+get controler data via: for (HandType hand : HandType.values()) {final HandSwingData data = handData.get(hand);}
