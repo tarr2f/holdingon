@@ -73,6 +73,7 @@ configurations {
 }
 
 dependencies {
+    compileOnly files("lib/Visor-0.7.0-alpha.1+mc1.21.8-neoforge-api.jar")
 }
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
